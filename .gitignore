@@ -1,0 +1,15 @@
+# Local / machine-specific
+local.properties
+
+# Build outputs
+app/build/
+build/
+manual-build/out/
+
+# Manual-build toolchain artifacts (downloaded dependencies, not source)
+manual-build/deps/
+manual-build/libs/
+
+# Signing material — never commit keystores
+*.keystore
+*.jks
